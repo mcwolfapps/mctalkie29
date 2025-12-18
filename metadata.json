@@ -1,0 +1,9 @@
+{
+  "name": "TALKIE-CM",
+  "description": "A high-performance tactical communication interface featuring hands-free operation, real-time voice synthesis, and radar proximity tracking.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
